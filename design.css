@@ -1,0 +1,58 @@
+*{
+    margin:0;
+    padding:0;
+}
+.p{
+    display: flex;
+    font-size:smaller;
+    justify-content: space-around;
+    background-color:   #f5dedd;
+    height:50px;
+    align-items: center;
+
+}
+.ch{
+    display: flex;
+}
+.code{ 
+    align-items: center;
+    gap:10px;
+    display:flex;
+    font-size:x-large;
+}
+.app{
+    color: purple;
+
+}
+.dow{
+    border: 2px purple;
+}
+.menu{
+    display:flex;
+    justify-content: flex-end;
+    font-size: 10px;
+    font-style: normal;
+    gap:20px;
+    height: 50px;
+    align-items: center;
+
+    
+}
+nav{
+    
+    height: 50px;
+    
+}
+ul{
+    display:flex;
+    list-style-type: none;
+    padding-left: 400px;
+    justify-content: space-around;
+    align-items: center;
+    font-size: large;
+    
+}
+
+    
+
+    
